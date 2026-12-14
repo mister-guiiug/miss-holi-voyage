@@ -1,6 +1,6 @@
 ---
-title: Préparer un voyage en famille : les décisions à prendre, dans l'ordre
-description: Préparer un voyage en famille sans rien oublier : qui part et à quel âge, destination, questions à trancher, dates, vols, style de séjour et excursions, dans l'ordre.
+title: Préparer un voyage en famille : les décisions, dans l'ordre
+description: Préparer un voyage en famille sans rien oublier : voyageurs et âges, destination, dates, vols, style de séjour et excursions, dans l'ordre.
 date: 2026-11-07
 answer: Pour préparer un voyage en famille, décidez dans l'ordre : qui part et quel âge chacun aura au départ, la destination, les contraintes à trancher comme le budget ou le rythme, la fenêtre de dates, le vol, une base fixe ou un roadtrip, puis les excursions. Chaque décision borne la suivante, et la noter évite de rouvrir les débats.
 ---
