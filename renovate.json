@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>mister-guiiug/dev-pwa-config//renovate/default.json"]
+  "extends": ["github>mister-guiiug/dev-pwa-config//renovate/default.json"],
+  "packageRules": [
+    {
+      "description": "`requires-python` est un plancher, pas une version à suivre : « >=3.15.2 » admet déjà chaque correctif. Le relever au dernier (>=3.15.3, #70, 13/12/2026) exige un interpréteur que la CI et l'hébergeur du serveur MCP n'ont pas forcément, et uv refuse alors d'installer (vu sur mister-parc-mcp#17). Élargir laisse le plancher en place. Même règle que mister-parc-mcp#19.",
+      "matchDepTypes": ["requires-python"],
+      "rangeStrategy": "widen"
+    }
+  ]
 }
