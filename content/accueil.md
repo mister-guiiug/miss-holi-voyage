@@ -10,7 +10,7 @@ Pour démarrer, créez un foyer depuis l'accueil, puis votre premier voyage. Pou
 
 ## Vos données
 
-Sans compte, tout reste sur votre appareil, dans le navigateur. Avec un compte, ouvert par un lien reçu par e-mail ou par mot de passe, le foyer et ses voyages sont rangés dans la base Supabase de l'application et partagés avec les membres invités ; hors ligne, la dernière copie lue reste consultable, en lecture seule. Le compte se supprime depuis l'application. Les questions et les pistes d'excursions sont, pour l'instant, calculées par l'application elle-même à partir du dossier : rien ne part vers un service d'intelligence artificielle. La version publiée ne mesure pas l'audience et n'envoie pas de rapports d'erreur.
+Sans compte, tout reste sur votre appareil, dans le navigateur. Avec un compte, ouvert par un lien reçu par e-mail ou par mot de passe, le foyer et ses voyages sont rangés dans la base Supabase de l'application et partagés avec les membres invités ; hors ligne, la dernière copie lue reste consultable, en lecture seule. Le compte se supprime depuis l'application. Les questions et les pistes d'excursions sont, pour l'instant, calculées par l'application elle-même à partir du dossier : rien ne part vers un service d'intelligence artificielle. PostHog, dans son nuage européen, ne mesure l'audience qu'après accord dans un bandeau, et cet accord se retire dans les réglages. La version publiée n'envoie pas de rapports d'erreur.
 
 ## Prix
 
